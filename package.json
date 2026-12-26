@@ -1,0 +1,1 @@
+{"name":"quran-for-the-heart","private":true,"scripts":{"build":"node download-audio.mjs"}}
